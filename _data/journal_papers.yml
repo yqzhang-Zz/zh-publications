@@ -1,3 +1,12 @@
+- id: J032
+  venue: EXSY'26
+  title: Evolving LLM-Enhanced Knowledge Graph for Personalized Learning in AI Education
+  authors: Yiou Wang, Zhaokai Li, Zihao Liang, Ting Ke, Yang Lu and <strong>Yiqun Zhang</strong><sup>&#x2709;</sup>
+  tag: ''
+  link: #
+  anchor: paper-J032
+  bib: "@article{wang2026evolving,\n  author = {Wang, Yiou and Li, Zhaokai and Liang, Zihao and Ke, Ting and Lu, Yang and Zhang, Yiqun},\n  title = {{Evolving LLM-Enhanced Knowledge Graph for Personalized Learning in AI Education}},\n  journal = {Expert Systems},\n  year = {2026}\n}"
+  journal_key: EXSY
 - id: J031
   venue: CIM'26
   title: 'AOI-Net: Structural Face AOI-Guided Eye-Gaze Track Representation Learning for ASD Detection'

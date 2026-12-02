@@ -1,3 +1,12 @@
+- id: C063
+  venue: AAAI'27
+  title: 'SEAM: Semantic Enrichment through Cluster-Aware Metric Learning for Mixed-Data Clustering'
+  authors: Zihua Yang, Zhencheng Xie, Shuping Zhao, Peng Liu, <strong>Yiqun Zhang</strong><sup>&#x2709;</sup> and Yang Lu
+  tag: ''
+  link: '#'
+  anchor: paper-C063
+  bib: "@inproceedings{yang2027seam,\n  author = {Yang, Zihua and Xie, Zhencheng and Zhao, Shuping and Liu, Peng and Zhang, Yiqun and Lu, Yang},\n  title = {{SEAM: Semantic Enrichment through Cluster-Aware Metric Learning for Mixed-Data Clustering}},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},\n  year = {2027},\n  address = {Montreal, Canada, February 16--23}\n}"
+  conf_key: AAAI
 - id: C062
   venue: SIGMOD'27
   title: Exact Graph Structure Learning with Tensor Affinity for Topology-Refined Deep Clustering
